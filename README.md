@@ -243,3 +243,6 @@ Um sie zu übernehmen, die Datei nach `renovate.json5` kopieren und auf `main` p
   Neuere Releases ändern die Zielversionen, aber nicht die Struktur der Übungen.
 - Die Java-Anwendung nutzt Log4Shell **nicht** aus. Sie zeigt nur das verwundbare Muster (Benutzereingabe im Log).
 
+
+
+
